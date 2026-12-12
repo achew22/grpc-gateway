@@ -42,10 +42,10 @@ http_archive(
 
 http_archive(
     name = "googleapis",
-    sha256 = "f1b33bb68bd4e3362e5147b4ebe09bbf97de9c9b9afadf752b6b62c4b73406a4",
-    strip_prefix = "googleapis-0054cdcbd8ea44298f329d916d8173dd736fbaaa",
+    sha256 = "7336b673c9c11cd04b08ffab748cd11a5dcacee06e6d0a78ecf492c72d0a9b4a",
+    strip_prefix = "googleapis-b958589b4265234f5052c120077ca729f9e372e7",
     urls = [
-        "https://github.com/googleapis/googleapis/archive/0054cdcbd8ea44298f329d916d8173dd736fbaaa.zip",
+        "https://github.com/googleapis/googleapis/archive/b958589b4265234f5052c120077ca729f9e372e7.zip",
     ],
 )
 
